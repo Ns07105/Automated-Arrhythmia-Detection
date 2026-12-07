@@ -54,3 +54,22 @@ Signal Quality Index (SQI).
 This project is developed for academic and research
 purposes only. It is not a clinically validated
 medical diagnostic tool.
+
+## Dataset Availability
+
+The original datasets are not included in this
+repository. Previously generated outputs are
+available in the Jupyter notebook.
+
+## Project Limitations
+
+- Original results require the corresponding datasets
+  for reproduction.
+- Rhythm classification is experimental.
+- Reported accuracy has not been independently verified.
+- The prototype is not intended for clinical diagnosis.
+
+## Source Code
+
+[View Python Notebook](Arrhythmia_Detection.ipynb)
+
